@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="E-cy" format="2">
+  <advance width="518"/>
+  <unicode hex="0404"/>
+  <outline>
+    <contour>
+      <point x="109" y="308" type="line"/>
+      <point x="109" y="191" type="line"/>
+      <point x="310" y="191" type="line"/>
+      <point x="310" y="308" type="line"/>
+    </contour>
+    <component base="c"/>
+  </outline>
+</glyph>

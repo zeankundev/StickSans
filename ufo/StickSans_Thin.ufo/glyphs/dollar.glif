@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dollar" format="2">
+  <advance width="539"/>
+  <unicode hex="0024"/>
+  <outline>
+    <contour>
+      <point x="276" y="-107" type="line"/>
+      <point x="286" y="-107" type="line"/>
+      <point x="286" y="808" type="line"/>
+      <point x="276" y="808" type="line"/>
+    </contour>
+    <component base="S" xOffset="-1"/>
+  </outline>
+</glyph>
